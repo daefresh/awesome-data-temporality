@@ -24,6 +24,7 @@ Data versioning is the practice of storing multiple versions of the same data an
 - [Dolt](https://github.com/dolthub/dolt) Dolt is Git for Data!
 - [Pachyderm](https://www.pachyderm.com/) Pachyderm data versioning technology 
 - [wrgl](https://www.wrgl.co/) Data version control for data projects
+- [dvn](https://mgao6767.github.io/dvn/) Versions datasets on disk and lets readers clone their history and pull updates over HTTPS.
 - [neptune](https://neptune.ai/) Log, organize, compare, register, and share all your ML model metadata in a single place
 - [Git LFS](https://git-lfs.com/) An open source Git extension for versioning large files
 - [DagsHub](https://dagshub.com/) Where people build data science projects
